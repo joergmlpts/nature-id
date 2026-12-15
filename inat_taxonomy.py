@@ -139,8 +139,7 @@ def load_inat_taxonomy():
                         gId2Taxon[id] = inat_taxon
                         if len(gId2Taxon) % 10000 == 0:
                             print(f' {len(gId2Taxon):,} ' if len(gId2Taxon) %
-                                  100000 == 0 else '.', end='')
-                            sys.stdout.flush()
+                                  100000 == 0 else '.', end='', flush=True)
 
         assert ROOT_TAXON_ID in gId2Taxon
         print(f' {len(gId2Taxon):,}.')
